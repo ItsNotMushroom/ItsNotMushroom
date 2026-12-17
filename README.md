@@ -1,4 +1,5 @@
-Hi, I'm Mashrur Islam 👋
+Hi, I'm Mashrur Islam
+
 Computer Vision Researcher | Medical Imaging | Machine Learning | AI for Healthcare
 
 I am a Mathematics and Artificial Intelligence researcher with a strong interest in developing intelligent systems for medical imaging, 3D computer vision, and accessible AI technologies.
@@ -6,15 +7,26 @@ I am a Mathematics and Artificial Intelligence researcher with a strong interest
 Currently working on research and software development at the intersection of deep learning, mathematical foundations, and real-world healthcare applications.
 
 🔬 Research Interests
+
 3D Computer Vision and Medical Image Analysis
+
 Deep Learning and 3D Convolutional Neural Networks
+
 Dental Imaging and CBCT Analysis
+
 Medical Image Segmentation
+
 Domain Adaptation and Generalization
+
 Geometric Deep Learning
+
 Mathematical Foundations of Machine Learning
+
 Resource-Efficient AI and Assistive Technologies
+
+
 🚀 Featured Projects
+
 🦷 Voxident — AI Dental Imaging Platform
 
 Co-Founder & Technical Lead
