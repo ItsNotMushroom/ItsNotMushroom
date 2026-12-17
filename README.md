@@ -28,7 +28,8 @@ Clinician-in-the-loop review and revision-pinned reporting.
 
 Academic supervision:
 
-Иванский Юрий Владимирович
+Yuri Ivanskiy
+
 Lyudmila Yermolaeva
 
 🔗 Explore Voxident Repository
@@ -52,10 +53,8 @@ State Registration Certificate No. 2025663637 (2025).
 🎓 Education
 
 Saint Petersburg State University (SPbU)
-Bachelor of Science in Mathematics and Artificial Intelligence
-2022–2026
 
-GPA: 4.41/5.00
+Bachelor of Science in Mathematics and Artificial Intelligence | 2022–2026
 
 Russian Government Scholarship | Enhanced Academic Scholarship
 
@@ -76,14 +75,23 @@ Mathematics: Functional Analysis, Measure Theory, Probability and Statistics
 Engineering: Software Architecture, 3D Visualization, Technical Documentation
 
 🌐 Languages
+
 Bengali — Native
+
 English — C1
+
 Russian — B1
+
 Hindi — B1
+
 Arabic — B1
+
 German — B1
+
 📬 Contact
+
 Email: m.mashrur.islam@gmail.com
+
 ORCID: 0009-0007-8846-8925
 
 Interested in research collaborations, medical AI, computer vision, and interdisciplinary research.
