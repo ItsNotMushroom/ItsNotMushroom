@@ -1,107 +1,81 @@
+Hi, I'm Mashrur Islam 👋
 
-<h1 align="center">Hi, I'm Mashrur Islam 👋</h1>
+Mathematics & AI Researcher · Computer Vision · Medical AI
 
-<h3 align="center">
-  Mathematics & AI Researcher · Computer Vision · Medical AI
-</h3>
+I work at the intersection of mathematics, artificial intelligence, and medical imaging, building intelligent systems that connect deep learning research with real-world healthcare applications.
 
-<p align="center">
-  <i>Bridging mathematical foundations, intelligent vision, and real-world healthcare.</i>
-</p>
+My interests span 3D computer vision, medical image analysis, geometric learning, and accessible AI — with a particular focus on turning complex imaging data into meaningful, practical tools.
 
----
+🔬 Research Focus
 
-I work at the intersection of **mathematics, artificial intelligence, and medical imaging**, developing intelligent systems that connect deep learning research with real-world healthcare applications.
+3D Computer Vision & Medical Image Analysis; Deep Learning & 3D Convolutional Neural Networks; Dental Imaging & CBCT Analysis; Medical Image Segmentation; Domain Adaptation & Generalization; Geometric Deep Learning; Mathematical Foundations of Machine Learning; Resource-Efficient & Assistive AI
 
-My interests span 3D computer vision, medical image analysis, geometric learning, and accessible AI — with a particular focus on transforming complex imaging data into meaningful, practical solutions.
+🚀 Selected Projects
 
-## 🔬 Research Interests
+🦷 Voxident — AI-Powered Dental Imaging
 
-- 3D Computer Vision & Medical Image Analysis
-- Deep Learning & 3D Convolutional Neural Networks
-- Dental Imaging & CBCT Analysis
-- Medical Image Segmentation
-- Domain Adaptation & Generalization
-- Geometric Deep Learning
-- Mathematical Foundations of Machine Learning
-- Resource-Efficient AI & Assistive Technologies
+Co-Founder & Technical Lead
 
-## 🚀 Featured Projects
+An interdisciplinary research and software development initiative at Saint Petersburg State University, Faculty of Mathematics and Mechanics, co-developed with Hashem Bin Sumait M.A.
 
-### 🦷 [Voxident](YOUR_VOXIDENT_REPOSITORY_LINK) — AI Dental Imaging Platform
+Academic Supervisors: Yuri Ivanskiy · Lyudmila Yermolaeva
 
-**Co-Founder & Technical Lead**
+→ Explore Voxident: https://github.com/HshowMe/voxident-showcase
 
-An interdisciplinary dental imaging research and software development initiative at Saint Petersburg State University, Faculty of Mathematics and Mechanics, co-developed with Hashem Bin Sumait M.A.
-
-- AI-assisted analysis of 2D dental radiographs and 3D CBCT scans.
-- FDI-based tooth identification and segmentation.
-- 3D anatomical visualization and physical geometry reconstruction.
-- Clinician-in-the-loop review and revision-pinned reporting.
-
-**Academic Supervisors:** Yuri Ivanskiy · Lyudmila Yermolaeva
-
-### 👁️ Dristirekha — Eye-Gaze Communication System
+👁️ Dristirekha — Gaze-Based Communication
 
 An independent assistive computer vision project exploring accessible communication through eye-gaze tracking using an affordable smartphone camera.
 
-### 🦷 Dental X-ray Navigator
+🦷 Dental X-ray Navigator
 
 Co-developed registered software for AI-assisted dental radiograph analysis and diagnostic support.
 
-*State Registration Certificate No. 2025664428 · 2025*
+State Registration Certificate No. 2025664428 · 2025
 
-### 🧊 3D Voyager
+🧊 3D Voyager
 
 Co-developed registered software for 3D visualization and interactive spatial navigation.
 
-*State Registration Certificate No. 2025663637 · 2025*
+State Registration Certificate No. 2025663637 · 2025
 
-## 🎓 Education
+🎓 Education
 
-**Saint Petersburg State University (SPbU)**
+Saint Petersburg State University (SPbU)
 
-B.Sc. in Mathematics and Artificial Intelligence | 2022–2026
+B.Sc. in Mathematics and Artificial Intelligence · 2022–2026
 
-- Russian Government Scholarship
-- Enhanced Academic Scholarship
+Russian Government Scholarship | Enhanced Academic Scholarship
 
-## 📚 Publications & Research
+📚 Research & Publications
 
-- **Application of Artificial Neural Networks in the Recognition of X-Ray Images in Outpatient Dentistry** — Russian Electronic Journal of Radiology, 2025.
-- **3D CNNs for Diagnostic Recognition in Dental CBCT Imaging** — 2026, under review.
-- **Domain Adaptation for 3D Dental CBCT Segmentation Across Scanner Protocols** — 2026, under review.
+1. Application of Artificial Neural Networks in the Recognition of X-Ray Images in Outpatient Dentistry — Russian Electronic Journal of Radiology, 2025.
 
-## 🛠️ Technical Skills
+2. 3D CNNs for Diagnostic Recognition in Dental CBCT Imaging — 2026, under review.
 
-| Category | Technologies & Expertise |
-|:--|:--|
-| Programming | Python · C++ · SQL |
-| Deep Learning | PyTorch · TensorFlow · CNNs |
-| Computer Vision | Medical Imaging · Segmentation · 3D Analysis |
-| Mathematics | Functional Analysis · Measure Theory · Probability & Statistics |
-| Engineering | Software Architecture · 3D Visualization · Technical Documentation |
+3. Domain Adaptation for 3D Dental CBCT Segmentation Across Scanner Protocols — 2026, under review.
 
-## 🌍 Languages
+🛠️ Technical Stack
 
-- Bengali — Native
-- English — C1
-- Russian — B1
-- Hindi — B1
-- Arabic — B1
-- German — B1
+Programming	Python · C++ · SQL
 
-## 📬 Connect
+Deep Learning	PyTorch · TensorFlow · CNNs
 
-- **Email:** [m.mashrur.islam@gmail.com](mailto:m.mashrur.islam@gmail.com)
-- **ORCID:** [0009-0007-8846-8925](https://orcid.org/0009-0007-8846-8925)
+Computer Vision	Medical Imaging · Segmentation · 3D Analysis
 
----
+Mathematics	Functional Analysis · Measure Theory · Probability & Statistics
 
-<p align="center">
-  <i>Interested in research collaborations, medical AI, computer vision, and interdisciplinary research.</i>
-</p>
+Engineering	Software Architecture · 3D Visualization · Technical Documentation
 
-<p align="center">
-  <b>Building intelligent systems. Grounded in mathematics. Driven by impact.</b>
-</p>
+🌍 Languages
+
+Bengali (Native) · English (C1) · Russian (B1) · Hindi (B1) · Arabic (B1) · German (B1)
+
+📬 Connect
+
+Email: m.mashrur.islam@gmail.com
+
+ORCID: 0009-0007-8846-8925
+
+Interested in research collaborations, interdisciplinary projects, medical AI, and the mathematics behind intelligent systems.
+
+"Bridging mathematical foundations, intelligent vision, and real-world impact."
